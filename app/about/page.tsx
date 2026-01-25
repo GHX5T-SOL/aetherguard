@@ -71,7 +71,7 @@ export default function AboutPage() {
                   { icon: Target, label: 'Mission', value: 'Security' },
                   { icon: Shield, label: 'Focus', value: 'Web3' },
                   { icon: Heart, label: 'Values', value: 'Ethics' },
-                  { icon: Users, label: 'Team', value: 'Experts' },
+                  { icon: Shield, label: 'Protection', value: 'AI Era' },
                 ].map((item) => (
                   <Card key={item.label} glass className="text-center p-6">
                     <item.icon className="w-8 h-8 text-[var(--primary)] mx-auto mb-3" />

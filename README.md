@@ -1,4 +1,4 @@
-# 🛡️ AetherGuard Labs
+# 🛡️ AetherGuard Labs - Web3 Cybersecurity Platform
 
 <div align="center">
 
@@ -6,10 +6,10 @@
 
 [![Next.js](https://img.shields.io/badge/Next.js-16.1-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Remotion](https://img.shields.io/badge/Remotion-4.0-00D9FF?style=for-the-badge)](https://www.remotion.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38bdf8?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![React](https://img.shields.io/badge/React-19.2-61dafb?style=for-the-badge&logo=react)](https://reactjs.org/)
 
-[Live Demo](#) • [Documentation](#) • [Report Bug](#) • [Request Feature](#)
+**Ghost in the Shell Inspired Cyberpunk Design • Remotion Animations • AI-Powered Security**
 
 </div>
 
@@ -17,12 +17,13 @@
 
 ## 🌟 Overview
 
-AetherGuard Labs is a complete, immersive cyberpunk-themed website for a Web3 cybersecurity company. Built with cutting-edge technologies, this site features stunning holographic effects, liquid glass animations, and interactive 3D backgrounds that create an unforgettable user experience.
+AetherGuard Labs is a complete, immersive cyberpunk-themed website for a Web3 cybersecurity company. Built with cutting-edge technologies including Remotion for video animations, this site features stunning holographic effects, liquid glass animations, and interactive 3D backgrounds that create an unforgettable user experience.
 
 ### ✨ Key Features
 
-- 🎨 **Cyberpunk Design** - Holographic panels, liquid glass effects, neon glows, and glitch animations
-- 🎬 **Interactive Animations** - Three.js backgrounds, particle networks, and Framer Motion animations
+- 🎨 **Ghost in the Shell Aesthetic** - Retro cyberpunk design with scanlines, CRT effects, and holographic interfaces
+- 🎬 **Remotion Animations** - Video-powered animations and effects
+- 🎭 **Interactive 3D** - Three.js backgrounds, particle networks, and immersive scenes
 - 📱 **Fully Responsive** - Optimized for mobile, tablet, and desktop devices
 - ⚡ **Performance Optimized** - Fast loading times and smooth animations
 - 🔒 **Type-Safe** - Built with TypeScript for reliability
@@ -41,10 +42,10 @@ AetherGuard Labs is a complete, immersive cyberpunk-themed website for a Web3 cy
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/web3sec.git
+git clone https://github.com/GHX5T-SOL/aetherguard.git
 
 # Navigate to the project directory
-cd web3sec
+cd aetherguard
 
 # Install dependencies
 npm install
@@ -54,6 +55,13 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
+
+### Remotion Studio
+
+```bash
+# Start Remotion Studio for video editing
+npm run remotion
+```
 
 ### Build for Production
 
@@ -71,9 +79,9 @@ npm start
 
 | Page | Description |
 |------|-------------|
-| 🏠 **Home** | Hero section, value propositions, research spotlight, live scan demo, statistics dashboard |
-| ℹ️ **About** | Company story, mission, values, and team information |
-| 🔬 **Research** | Deep dive into AI threat modeling, infiltration operations, research projects |
+| 🏠 **Home** | Hero section, threat landscape, value propositions, research spotlight, live scan demo, statistics dashboard |
+| ℹ️ **About** | Company story, mission, values |
+| 🔬 **Research** | AI threat modeling, infiltration operations, research projects, methodology, publications |
 | 🛠️ **Products** | Consumer scanner and developer tools with detailed features |
 | 🎓 **Training** | Free training academy with modules and live practice domains |
 | 👨‍💻 **Developers** | API documentation, CI/CD integration, IDE plugins |
@@ -95,8 +103,9 @@ npm start
 - **[Tailwind CSS v4](https://tailwindcss.com/)** - Utility-first CSS framework
 - **[React 19](https://reactjs.org/)** - UI library
 
-### 3D & Animations
+### Animation & Video
 
+- **[Remotion](https://www.remotion.dev/)** - Create videos programmatically with React
 - **[Three.js](https://threejs.org/)** - 3D graphics library
 - **[React Three Fiber](https://docs.pmnd.rs/react-three-fiber)** - React renderer for Three.js
 - **[Framer Motion](https://www.framer.com/motion/)** - Animation library
@@ -116,37 +125,38 @@ npm start
 
 ## 🎨 Design System
 
-### Color Palette
+### Color Palette (Ghost in the Shell)
 
 ```css
-Primary:    #00F0FF  /* Electric Blue */
-Secondary:  #FF00FF  /* Neon Magenta */
-Accent:     #00FF41  /* Acid Green */
-Background: #000000  /* Deep Black */
-Surface:    #0A0E27  /* Dark Navy */
+Primary:    #00D9FF  /* Electric Cyan */
+Secondary:  #FF6B9D  /* Neon Pink */
+Accent:     #00FF88  /* Matrix Green */
+Background: #0A0A0F  /* Deep Space */
+Surface:    #1A1A2E  /* Dark Navy */
 ```
 
 ### Typography
 
-- **Headings**: [Orbitron](https://fonts.google.com/specimen/Orbitron) - Modern sans-serif
-- **Subheadings**: [Exo 2](https://fonts.google.com/specimen/Exo+2) - Futuristic font
+- **Headings**: [Orbitron](https://fonts.google.com/specimen/Orbitron) - Futuristic sans-serif
+- **Subheadings**: [Exo 2](https://fonts.google.com/specimen/Exo+2) - Modern geometric
 - **Body**: [Inter](https://fonts.google.com/specimen/Inter) - Clean and readable
 
 ### Visual Effects
 
 - **Holographic Panels** - Translucent panels with depth and mouse tracking
-- **Liquid Glass** - Refractive glass surfaces with blur effects
+- **Liquid Glass** - Refractive glass surfaces with blur and scanline effects
 - **Glitch Text** - Animated glitch text effects
 - **Neon Glow** - Neon border and glow effects
 - **Particle Networks** - Interactive particle network canvas
 - **Circuit Grids** - Three.js powered circuit grid backgrounds
+- **CRT Scanlines** - Retro monitor scanline effects
 
 ---
 
 ## 📁 Project Structure
 
 ```
-web3sec/
+aetherguard/
 ├── app/                      # Next.js app router pages
 │   ├── about/               # About page
 │   ├── architecture/         # Technical architecture
@@ -160,35 +170,46 @@ web3sec/
 │   ├── roadmap/              # Company roadmap
 │   ├── training/             # Training academy
 │   ├── layout.tsx            # Root layout
-│   ├── page.tsx              # Home page
-│   └── globals.css           # Global styles
+│   ├── page.tsx             # Home page
+│   └── globals.css          # Global styles
 ├── components/               # React components
 │   ├── ui/                   # Base UI components
-│   │   ├── Button.tsx
-│   │   ├── Card.tsx
-│   │   └── Container.tsx
 │   ├── effects/              # Visual effect components
-│   │   ├── GlitchText.tsx
-│   │   ├── HolographicPanel.tsx
-│   │   ├── LiquidGlass.tsx
-│   │   └── NeonGlow.tsx
-│   ├── backgrounds/          # Background animations
-│   │   ├── CyberpunkBackground.tsx
-│   │   └── ParticleNetwork.tsx
-│   ├── animations/           # Animation components
-│   │   └── ScanBeam.tsx
-│   └── navigation/          # Navigation components
-│       ├── Navbar.tsx
-│       └── Footer.tsx
+│   ├── backgrounds/         # Background animations
+│   ├── animations/          # Animation components
+│   ├── remotion/            # Remotion video components
+│   └── navigation/          # Navbar and Footer
 ├── lib/                      # Utilities and constants
-│   ├── constants.ts          # App constants
-│   └── utils.ts              # Utility functions
-├── public/                   # Static assets
-├── package.json
-├── tsconfig.json
-├── next.config.ts
-└── README.md
+├── remotion.config.ts        # Remotion configuration
+├── mcp-config.json          # MCP server configuration
+└── package.json
 ```
+
+---
+
+## 🔧 MCP Configuration
+
+This project uses Model Context Protocol (MCP) servers. Add the following to your Cursor MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "remotion-documentation": {
+      "command": "npx",
+      "args": ["@remotion/mcp@latest"]
+    },
+    "nano-banana": {
+      "command": "npx",
+      "args": ["nano-banana-mcp"],
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyDHwqhBzK7ptHWDYDMo4CSE51Ff8f2rpKs"
+      }
+    }
+  }
+}
+```
+
+See `mcp-config.json` in the project root for the complete configuration.
 
 ---
 
@@ -203,7 +224,7 @@ web3sec/
 ### Effect Components
 
 - **HolographicPanel** - Interactive panels with mouse-tracking holographic effects
-- **LiquidGlass** - Refractive glass surfaces with customizable blur
+- **LiquidGlass** - Refractive glass surfaces with customizable blur and scanlines
 - **GlitchText** - Animated glitch text with intensity controls
 - **NeonGlow** - Neon glow effects with pulse animations
 
@@ -211,6 +232,11 @@ web3sec/
 
 - **CyberpunkBackground** - Three.js powered circuit grid with floating particles
 - **ParticleNetwork** - Interactive particle network with connection lines
+
+### Remotion Components
+
+- **GhostShellScan** - Scanning text animation effect
+- **HologramText** - Holographic text with glitch effects
 
 ---
 
@@ -220,7 +246,7 @@ web3sec/
 
 The easiest way to deploy is using [Vercel](https://vercel.com):
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/web3sec)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/GHX5T-SOL/aetherguard)
 
 1. Push your code to GitHub
 2. Import your repository to Vercel
@@ -243,13 +269,34 @@ This Next.js app can be deployed on any platform that supports Node.js:
 ```bash
 # Development
 npm run dev          # Start development server
+npm run remotion     # Start Remotion Studio
 
 # Production
 npm run build        # Create production build
 npm start            # Start production server
+npm run remotion:render  # Render Remotion videos
 
 # Code Quality
 npm run lint         # Run ESLint
+```
+
+---
+
+## 🎬 Remotion Usage
+
+This project includes Remotion for programmatic video creation. Use Remotion components in your React pages:
+
+```tsx
+import { Player } from '@remotion/player';
+import { GhostShellScan } from '@/components/remotion/GhostShellScan';
+
+<Player
+  component={GhostShellScan}
+  durationInFrames={120}
+  compositionWidth={1920}
+  compositionHeight={1080}
+  fps={30}
+/>
 ```
 
 ---
@@ -272,22 +319,12 @@ This project is private and proprietary. All rights reserved.
 
 ---
 
-## 👥 Team
-
-Built with ❤️ by the AetherGuard Labs team
-
-- **Security Researchers** - AI threat modeling and infiltration operations
-- **Developers** - Building the tools that make Web3 safer
-- **Designers** - Creating immersive cyberpunk experiences
-
----
-
 ## 🔗 Links
 
 - **Website**: [aetherguardlabs.com](#)
 - **Twitter**: [@aetherguardlabs](#)
 - **LinkedIn**: [AetherGuard Labs](#)
-- **GitHub**: [@aetherguardlabs](#)
+- **GitHub**: [@GHX5T-SOL/aetherguard](https://github.com/GHX5T-SOL/aetherguard)
 - **Discord**: [Join our community](#)
 
 ---
@@ -296,6 +333,6 @@ Built with ❤️ by the AetherGuard Labs team
 
 **Made with ⚡ by AetherGuard Labs**
 
-[⬆ Back to Top](#-aetherguard-labs)
+[⬆ Back to Top](#-aetherguard-labs---web3-cybersecurity-platform)
 
 </div>

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "remotion-documentation": {
+      "command": "npx",
+      "args": ["@remotion/mcp@latest"]
+    },
+    "nano-banana": {
+      "command": "npx",
+      "args": ["nano-banana-mcp"],
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyDHwqhBzK7ptHWDYDMo4CSE51Ff8f2rpKs"
+      }
+    }
+  }
+}

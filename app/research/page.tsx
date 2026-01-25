@@ -455,7 +455,7 @@ export default function ResearchPage() {
         </Container>
       </section>
 
-      {/* Research Team */}
+      {/* Research Methodology */}
       <section className="relative py-20 bg-[var(--surface)]/50">
         <Container>
           <motion.div
@@ -467,51 +467,53 @@ export default function ResearchPage() {
           >
             <h2 className="font-heading text-4xl md:text-5xl font-bold mb-4">
               <NeonGlow color="secondary" intensity="medium">
-                Research Team
+                Research Methodology
               </NeonGlow>
             </h2>
             <p className="text-lg text-[var(--foreground-muted)] max-w-2xl mx-auto">
-              Our team of security researchers, AI experts, and ethical hackers
+              Our systematic approach to uncovering tomorrow's threats
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                name: 'Dr. Sarah Chen',
-                role: 'Head of Research',
-                expertise: 'AI Security, Threat Modeling',
-                bio: 'Former security researcher at leading blockchain security firms. PhD in Computer Science with focus on AI-enabled attacks.',
+                step: '01',
+                title: 'Threat Intelligence',
+                description: 'Continuous monitoring of threat actor forums, dark web markets, and attack patterns',
               },
               {
-                name: 'Marcus Rodriguez',
-                role: 'Senior Threat Intelligence Analyst',
-                expertise: 'Infiltration Operations, Social Engineering',
-                bio: '15+ years in cybersecurity. Expert in ethical hacking and threat actor network analysis.',
+                step: '02',
+                title: 'AI Modeling',
+                description: 'Simulating AI-powered attacks using advanced models to predict future threats',
               },
               {
-                name: 'Dr. James Park',
-                role: 'AI Research Lead',
-                expertise: 'Machine Learning, LLM Security',
-                bio: 'Published researcher in AI safety and adversarial machine learning. Former ML engineer at top tech companies.',
+                step: '03',
+                title: 'Field Research',
+                description: 'Ethical infiltration operations to understand real-world attack methodologies',
               },
-            ].map((member, index) => (
+              {
+                step: '04',
+                title: 'Defense Development',
+                description: 'Building proactive security tools based on discovered attack vectors',
+              },
+            ].map((method, index) => (
               <motion.div
-                key={member.name}
+                key={method.step}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
                 <HolographicPanel>
-                  <Card glass className="text-center">
-                    <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-gradient-to-br from-[var(--primary)]/20 to-[var(--secondary)]/20 border-2 border-[var(--primary)]/30 flex items-center justify-center">
-                      <Users className="w-12 h-12 text-[var(--primary)]" />
+                  <Card glass className="h-full">
+                    <div className="space-y-4">
+                      <div className="text-3xl font-heading font-bold text-[var(--primary)] opacity-50">
+                        {method.step}
+                      </div>
+                      <h3 className="font-heading text-xl font-bold">{method.title}</h3>
+                      <p className="text-sm text-[var(--foreground-muted)]">{method.description}</p>
                     </div>
-                    <h3 className="font-heading text-xl font-bold mb-1">{member.name}</h3>
-                    <p className="text-sm text-[var(--primary)] mb-2">{member.role}</p>
-                    <p className="text-xs text-[var(--foreground-muted)] mb-3">{member.expertise}</p>
-                    <p className="text-sm text-[var(--foreground-muted)]">{member.bio}</p>
                   </Card>
                 </HolographicPanel>
               </motion.div>

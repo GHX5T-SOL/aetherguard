@@ -2,21 +2,23 @@
 @import "tailwindcss";
 
 :root {
-  /* Cyberpunk Color Palette */
-  --primary: #00F0FF;
-  --primary-dark: #00C4D4;
-  --secondary: #FF00FF;
-  --secondary-dark: #CC00CC;
-  --accent: #00FF41;
-  --accent-dark: #00CC33;
-  --background: #000000;
-  --surface: #0A0E27;
-  --surface-light: #151B3D;
-  --foreground: #FFFFFF;
-  --foreground-muted: #B0B0B0;
-  --glow-primary: rgba(0, 240, 255, 0.3);
-  --glow-secondary: rgba(255, 0, 255, 0.3);
-  --glow-accent: rgba(0, 255, 65, 0.3);
+  /* Ghost in the Shell Retro Color Palette */
+  --primary: #00D9FF;
+  --primary-dark: #0099CC;
+  --secondary: #FF6B9D;
+  --secondary-dark: #CC4A7A;
+  --accent: #00FF88;
+  --accent-dark: #00CC6B;
+  --background: #0A0A0F;
+  --surface: #1A1A2E;
+  --surface-light: #2A2A3E;
+  --foreground: #E0E0E0;
+  --foreground-muted: #888888;
+  --glow-primary: rgba(0, 217, 255, 0.4);
+  --glow-secondary: rgba(255, 107, 157, 0.4);
+  --glow-accent: rgba(0, 255, 136, 0.4);
+  --scanline: rgba(0, 217, 255, 0.03);
+  --crt-flicker: rgba(0, 217, 255, 0.02);
 }
 
 @theme inline {
@@ -62,11 +64,24 @@ body::before {
   width: 100%;
   height: 100%;
   background: 
-    radial-gradient(circle at 20% 50%, rgba(0, 240, 255, 0.05) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(255, 0, 255, 0.05) 0%, transparent 50%),
-    radial-gradient(circle at 40% 20%, rgba(0, 255, 65, 0.03) 0%, transparent 50%);
+    radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 107, 157, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(0, 255, 136, 0.04) 0%, transparent 50%),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      var(--scanline) 2px,
+      var(--scanline) 4px
+    );
   pointer-events: none;
   z-index: 0;
+  animation: crt-flicker 0.15s infinite;
+}
+
+@keyframes crt-flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.98; }
 }
 
 /* Glitch Animation */
@@ -120,15 +135,34 @@ body::before {
   }
 }
 
-/* Liquid Glass Effect */
+/* Liquid Glass Effect - Ghost in the Shell Style */
 .glass {
-  background: rgba(10, 14, 39, 0.4);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(0, 240, 255, 0.2);
+  background: rgba(26, 26, 46, 0.6);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1px solid rgba(0, 217, 255, 0.3);
   box-shadow: 
-    0 8px 32px 0 rgba(0, 240, 255, 0.1),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+    0 8px 32px 0 rgba(0, 217, 255, 0.15),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 0 20px rgba(0, 217, 255, 0.1);
+  position: relative;
+}
+
+.glass::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 217, 255, 0.5), transparent);
+  animation: scanline-top 2s infinite;
+}
+
+@keyframes scanline-top {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
 }
 
 .glass-hover:hover {
