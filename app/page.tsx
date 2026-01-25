@@ -66,7 +66,7 @@ export default function Home() {
       <Navbar />
       
       {/* Hero Section - Enhanced Ghost in the Shell Style */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 pb-16">
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-b from-[var(--primary)]/8 via-transparent to-[var(--secondary)]/6" />
           <ScanBeam active={true} />
@@ -86,7 +86,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center space-y-8"
+            className="text-center space-y-10"
           >
             <motion.h1
               initial={{ opacity: 0, scale: 0.9 }}
@@ -105,12 +105,12 @@ export default function Home() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="space-y-4"
+              className="space-y-6"
             >
-              <p className="text-xl md:text-2xl text-[var(--foreground-muted)] max-w-3xl mx-auto font-subheading">
+              <p className="text-xl md:text-2xl text-[var(--foreground-muted)] max-w-3xl mx-auto font-subheading leading-relaxed">
                 {COMPANY_TAGLINE}
               </p>
-              <div className="flex items-center justify-center space-x-4 text-sm text-[var(--primary)] font-mono">
+              <div className="flex items-center justify-center space-x-6 text-sm text-[var(--primary)] font-mono">
                 <span>█ SYSTEM ONLINE</span>
                 <span className="animate-pulse">●</span>
                 <span>█ THREAT DETECTION ACTIVE</span>
@@ -121,15 +121,15 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+              className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-4"
             >
               <Link href="/pricing">
-                <Button variant="primary" size="lg" glow className="font-heading">
+                <Button variant="primary" size="lg" glow className="font-heading min-w-[200px]">
                   INITIALIZE SCAN
                 </Button>
               </Link>
               <Link href="/products">
-                <Button variant="ghost" size="lg" className="font-heading">
+                <Button variant="ghost" size="lg" className="font-heading min-w-[200px]">
                   VIEW SYSTEMS
                 </Button>
               </Link>

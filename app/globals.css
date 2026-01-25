@@ -229,7 +229,35 @@ body::before {
   color: var(--background);
 }
 
-::-moz-selection {
-  background: var(--primary);
-  color: var(--background);
+/* Improved spacing utilities */
+section {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 768px) {
+  section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+
+/* Better container spacing */
+.container-spacing {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .container-spacing {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-spacing {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
 }

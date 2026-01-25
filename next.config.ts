@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
     return config;
   },
   transpilePackages: ['remotion'],
+  // Add empty turbopack config to silence the error
+  turbopack: {},
 };
 
 export default nextConfig;
